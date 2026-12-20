@@ -11,7 +11,9 @@
       "default": "./src/index.ts"
     }
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "clean": "rm -rf dist",
@@ -21,8 +23,8 @@
   },
   "devDependencies": {
     "@testing-library/dom": "^10.4.1",
-    "@testing-library/jest-dom": "^6.9.1",
-    "jest-axe": "^8.0.0"
+    "@testing-library/jest-dom": "^8.0.0",
+    "jest-axe": "^11.0.0"
   },
   "dependencies": {
     "@cyber-sheet/cf-ui-core": "*"
