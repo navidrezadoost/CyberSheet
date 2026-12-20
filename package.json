@@ -13,24 +13,28 @@
   ],
   "overrides": {
     "@jest/reporters": {
-      "glob": "14.0.2"
+      "glob": "14.0.9"
     },
     "jest-config": {
-      "glob": "14.0.2"
+      "glob": "14.0.9"
     },
     "jest-runtime": {
-      "glob": "14.0.2"
+      "glob": "14.0.9"
     },
     "js-beautify": {
-      "glob": "14.0.2"
+      "glob": "14.0.9"
     },
     "test-exclude": {
-      "glob": "14.0.2",
-      "minimatch": "11.0.1"
+      "glob": "14.0.9",
+      "minimatch": "11.0.19"
     },
     "editorconfig": {
-      "minimatch": "11.0.1"
-    }
+      "minimatch": "11.0.19"
+    },
+    "cross-spawn": "7.1.2",
+    "ws": "8.23.4",
+    "glob": "14.0.9",
+    "minimatch": "11.0.19"
   },
   "scripts": {
     "dev": "vite",
@@ -66,25 +70,31 @@
   },
   "dependencies": {
     "@fluentui/react-icons": "^2.0.345",
-    "@smilodon/core": "^1.9.1-debug.0",
-    "@smilodon/react": "^1.9.2",
+    "@smilodon/core": "^1.10.0",
+    "@smilodon/react": "^1.10.0",
     "react": "19.2.6",
     "react-dom": "19.2.6",
     "vue": "^3.5.45"
   },
   "devDependencies": {
-    "@playwright/test": "^1.64.1",
+    "@angular/common": "22.3.3",
+    "@angular/compiler": "22.3.3",
+    "@angular/compiler-cli": "22.3.3",
+    "@angular/core": "22.3.3",
+    "@angular/platform-browser": "22.3.3",
+    "@angular/platform-browser-dynamic": "22.3.3",
+    "@playwright/test": "^1.66.0",
     "@testing-library/jest-dom": "^6.9.1",
     "@types/jest": "^30.0.0",
     "@types/node": "^25.9.0",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
-    "@vitejs/plugin-react": "^6.1.2",
+    "@vitejs/plugin-react": "^6.3.1",
     "deepmerge": "file:packages/deepmerge-safe",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
     "ts-jest": "^29.4.9",
     "typescript": "^6.0.3",
-    "vite": "^8.3.4"
+    "vite": "^8.4.2"
   }
 }
