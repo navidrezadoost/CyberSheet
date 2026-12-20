@@ -73,6 +73,12 @@
     "vue": "^3.5.41"
   },
   "devDependencies": {
+    "@angular/common": "22.3.3",
+    "@angular/compiler": "22.3.3",
+    "@angular/compiler-cli": "22.3.3",
+    "@angular/core": "22.3.3",
+    "@angular/platform-browser": "22.3.3",
+    "@angular/platform-browser-dynamic": "22.3.3",
     "@playwright/test": "^1.66.0",
     "@testing-library/jest-dom": "^6.9.1",
     "@types/jest": "^30.0.0",
