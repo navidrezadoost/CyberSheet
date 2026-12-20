@@ -4,7 +4,7 @@
 
 ### What Runs Automatically
 
-**On every push to `main` or `develop`:**
+**On every push to `main` or `development`:**
 - ✅ Unit tests (Node 18.x & 20.x)
 - ✅ E2E tests (Playwright + Chromium)
 - ✅ Framework wrapper tests (React/Vue/Angular/Svelte)
